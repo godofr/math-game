@@ -1,11 +1,11 @@
 Esta es la lista de números:
+2
 3
 4
-7
-8
-20
-100
+10
+25
+65
 
 Este es el objetivo a conseguir:
-202
+951
 
